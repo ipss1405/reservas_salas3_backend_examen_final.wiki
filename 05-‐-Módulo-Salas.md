@@ -96,10 +96,10 @@ Nombre actualizado: Sala Examen Editada
 
 ### Imagen
 
-
+<img width="1253" height="99" alt="image" src="https://github.com/user-attachments/assets/0898bfb9-471a-4977-8c0f-81fa6ffb53f5" />
 
 ```txt
-<img width="1253" height="99" alt="image" src="https://github.com/user-attachments/assets/0898bfb9-471a-4977-8c0f-81fa6ffb53f5" />
+
 
 ```
 
