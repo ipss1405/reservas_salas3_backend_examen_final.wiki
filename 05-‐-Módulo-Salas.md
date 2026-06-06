@@ -34,10 +34,10 @@ Se accede al módulo de salas desde el frontend. El sistema muestra una tabla co
 ### Imagen
 
 <img width="1196" height="295" alt="image" src="https://github.com/user-attachments/assets/5db4f736-05a5-407b-9d50-79e5f2c8f25d" />
-
+<img width="1179" height="325" alt="image" src="https://github.com/user-attachments/assets/d548a496-f01c-4372-9143-d63e3c77291e" />
 
 ```txt
-<img width="1179" height="325" alt="image" src="https://github.com/user-attachments/assets/d548a496-f01c-4372-9143-d63e3c77291e" />
+
 
 ```
 
@@ -125,7 +125,7 @@ Esta acción permite mantener trazabilidad de las salas registradas y evita perd
 
 
 ```txt
-Aquí debe ir la captura donde Sala Examen Editada aparece con estado no_disponible.
+
 ```
 
 ---
