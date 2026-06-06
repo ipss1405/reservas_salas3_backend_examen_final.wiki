@@ -113,10 +113,10 @@ Se inicia sesión correctamente desde el frontend y se muestra el panel principa
 
 
 ```txt
-<img width="1200" height="597" alt="image" src="https://github.com/user-attachments/assets/87994475-c5d4-465a-937f-d39293463796" />
+
 
 ```
-
+<img width="1200" height="597" alt="image" src="https://github.com/user-attachments/assets/87994475-c5d4-465a-937f-d39293463796" />
 ---
 
 ## Importancia del frontend en el sistema
