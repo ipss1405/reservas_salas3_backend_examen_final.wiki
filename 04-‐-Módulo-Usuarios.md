@@ -137,12 +137,12 @@ Se accede al módulo de usuarios inactivos. En esta vista se muestra el usuario 
 
 ### Imagen
 
-<img width="1160" height="421" alt="image" src="https://github.com/user-attachments/assets/5c74be3a-8749-4554-afb9-0eeedd96e165" />
+
 
 ```txt
 
 ```
-
+<img width="1160" height="421" alt="image" src="https://github.com/user-attachments/assets/5c74be3a-8749-4554-afb9-0eeedd96e165" />
 ---
 
 ## Importancia del módulo de usuarios
