@@ -11,8 +11,8 @@ Para levantar el servidor backend se utiliza el siguiente comando:
 ```bash
 npm.cmd run dev
 
-<img width="629" height="282" alt="image" src="https://github.com/user-attachments/assets/e43a9d32-4474-431a-b73a-8931727615f2" />
 
+<img width="629" height="282" alt="image" src="https://github.com/user-attachments/assets/e43a9d32-4474-431a-b73a-8931727615f2" />
 
 Swagger / OpenAPI
 
