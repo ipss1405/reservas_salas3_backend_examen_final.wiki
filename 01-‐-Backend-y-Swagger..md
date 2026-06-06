@@ -43,7 +43,6 @@ Se ejecuta el backend desde la terminal de Visual Studio Code. El sistema confir
 
 Ejemplo de cómo debe quedar después de pegar la imagen:
 
-<img width="629" height="282" alt="Backend ejecutándose" src="URL_DE_LA_IMAGEN" />
 
 ---
 
@@ -84,7 +83,8 @@ PEGAR PANTALLAZO AQUÍ: pantalla de Swagger mostrando el título `API Sistema de
 
 Ejemplo de cómo debe quedar después de pegar la imagen:
 
-<img width="1180" height="583" alt="Swagger Examen Final" src="URL_DE_LA_IMAGEN" />
+<img width="1220" height="561" alt="image" src="https://github.com/user-attachments/assets/a200fb08-f434-40a2-ba9d-e8e417298f5d" />
+
 
 ---
 
